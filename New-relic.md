@@ -4,7 +4,7 @@ https://docs.newrelic.com/docs/servers/new-relic-servers-linux/installation-conf
 
 ## Agent plugin for mongo, redis, nginx etc
 
-sudo pip install pymngo
+sudo pip install pymongo
 
 require python2.7
 
