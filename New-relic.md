@@ -9,6 +9,9 @@ sudo pip install pymngo
 require python2.7
 
 https://pypi.python.org/pypi/newrelic_plugin_agent
+Edit config.
+
+Add `newrelic-plugin-agent -c /etc/newrelic/newrelic-plugin-agent.cfg` to /etc/rc.local before `exit 0`
 
 ## Enable docker statistics
 
